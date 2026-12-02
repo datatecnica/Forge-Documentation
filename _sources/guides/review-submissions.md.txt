@@ -1,0 +1,48 @@
+# Review submissions
+> Status: Draft · verified 2026-11-24 — checked against the code; needs a pass in the running app
+
+A reviewer checks each file sent for review against its gold dataset, then accepts it into gold, sends it back or rejects it.
+
+## On this page
+- **Pending Review (N)**: the queue at the top of **Gold**, one row per data project. Pick a submission if a project has several.
+- **Review**: opens the **Review Submission** screen.
+- **Claim for review**: takes the submission so only you can decide it.
+- Review sections: **Requested by the submitter**, **File problems**, **Warnings**, **New rows**, **All rows in this file** and others. Each says if it blocks accept.
+- **Download reviewed CSV**: the data as accept would write it.
+- **Accept…**, **Reject…**, **Send back…**, **Release claim**: shown once you hold the claim.
+- **Take over review**: Org/Admin only, when someone else holds the claim.
+
+## Common tasks
+### Claim a submission
+1. On **Gold**, click **Review** on a row in **Pending Review**, or **Go to Gold →** in your notifications.
+2. Click **Claim for review**.
+
+### Resolve what blocks accept
+1. Open each section marked as blocking and answer every item (keep gold's value or use the file's).
+2. Use **Leave out selected** or **Return selected to submitter…** for rows that should not go in.
+3. Wait for **Ready to accept.** at the top.
+
+### Accept a submission
+1. Click **Accept…**. The dialog shows exactly what will be written.
+2. Add **Notes for the submitter (optional)**, then **Accept and write to gold**.
+3. New rows get their identifiers now; before accept they are only previews.
+4. On datasets without identity levels the button is **Accept**: pick the **Match column**, then **Confirm & publish**.
+
+### Reject or send back
+- **Reject…** needs a reason. Nothing is written to gold and the submission is closed.
+- **Send back…** needs a comment. The submitter fixes the file and sends it again.
+
+## Who can do what
+- **Org/Admin**: review every submission and take over another reviewer's claim.
+- **Admins of a gold dataset** (listed on the dataset): review its submissions, including **User** accounts.
+- Everyone else, and viewers even if listed, cannot review.
+
+## Gotchas
+- Accept and reject are final. To change accepted rows, a dataset admin edits them in **Edit Gold**, or the submitter uploads a corrected file and sends it for review.
+- Only the reviewer holding the claim can decide. A claim expires after an hour by default.
+- **Send back…** appears only on datasets with identity levels. On other datasets, use **Reject** with a reason; the submitter then uploads a fixed file.
+- Once accept has started, the submission can't be sent back.
+- You may review your own submission, but you get no "pending review" email for it.
+- The submitter is emailed when you accept, reject or send back, with your note.
+
+See also [Upload data and send it for review](upload-and-send-for-review.md) and [Manage gold datasets](manage-gold-datasets.md).

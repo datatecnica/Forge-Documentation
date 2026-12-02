@@ -1,0 +1,209 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Review submissions &mdash; Forge  documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=1e2d013c" />
+
+  
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=5929fcd5"></script>
+      <script src="../_static/doctools.js?v=9a2dae69"></script>
+      <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Upload data and send it for review" href="upload-and-send-for-review.html" />
+    <link rel="prev" title="Use reference tables" href="reference-tables.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search"  style="background: #2980B9" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            Forge
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Overview</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../platform/forge-executive-summary.html">Forge</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">User guides</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="define-a-schema.html">Define a schema</a></li>
+<li class="toctree-l1"><a class="reference internal" href="getting-started.html">Getting started</a></li>
+<li class="toctree-l1"><a class="reference internal" href="harmonize-data-to-a-schema.html">Harmonize data to a schema</a></li>
+<li class="toctree-l1"><a class="reference internal" href="manage-gold-datasets.html">Manage gold datasets</a></li>
+<li class="toctree-l1"><a class="reference internal" href="manage-users-and-roles.html">Manage users and roles</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference-tables.html">Use reference tables</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Review submissions</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#on-this-page">On this page</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#common-tasks">Common tasks</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#claim-a-submission">Claim a submission</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#resolve-what-blocks-accept">Resolve what blocks accept</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#accept-a-submission">Accept a submission</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#reject-or-send-back">Reject or send back</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#who-can-do-what">Who can do what</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#gotchas">Gotchas</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="upload-and-send-for-review.html">Upload data and send it for review</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../reference/registry-api.html">Registry Service API</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/dataforge-api.html">DataForge API</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/sdk.html">Python SDK (forge-sdk)</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #2980B9" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">Forge</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Review submissions</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/guides/review-submissions.md.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="review-submissions">
+<h1>Review submissions<a class="headerlink" href="#review-submissions" title="Link to this heading"></a></h1>
+<blockquote>
+<div><p>Status: Draft · verified 2026-11-24 — checked against the code; needs a pass in the running app</p>
+</div></blockquote>
+<p>A reviewer checks each file sent for review against its gold dataset, then accepts it into gold, sends it back or rejects it.</p>
+<section id="on-this-page">
+<h2>On this page<a class="headerlink" href="#on-this-page" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p><strong>Pending Review (N)</strong>: the queue at the top of <strong>Gold</strong>, one row per data project. Pick a submission if a project has several.</p></li>
+<li><p><strong>Review</strong>: opens the <strong>Review Submission</strong> screen.</p></li>
+<li><p><strong>Claim for review</strong>: takes the submission so only you can decide it.</p></li>
+<li><p>Review sections: <strong>Requested by the submitter</strong>, <strong>File problems</strong>, <strong>Warnings</strong>, <strong>New rows</strong>, <strong>All rows in this file</strong> and others. Each says if it blocks accept.</p></li>
+<li><p><strong>Download reviewed CSV</strong>: the data as accept would write it.</p></li>
+<li><p><strong>Accept…</strong>, <strong>Reject…</strong>, <strong>Send back…</strong>, <strong>Release claim</strong>: shown once you hold the claim.</p></li>
+<li><p><strong>Take over review</strong>: Org/Admin only, when someone else holds the claim.</p></li>
+</ul>
+</section>
+<section id="common-tasks">
+<h2>Common tasks<a class="headerlink" href="#common-tasks" title="Link to this heading"></a></h2>
+<section id="claim-a-submission">
+<h3>Claim a submission<a class="headerlink" href="#claim-a-submission" title="Link to this heading"></a></h3>
+<ol class="arabic simple">
+<li><p>On <strong>Gold</strong>, click <strong>Review</strong> on a row in <strong>Pending Review</strong>, or <strong>Go to Gold →</strong> in your notifications.</p></li>
+<li><p>Click <strong>Claim for review</strong>.</p></li>
+</ol>
+</section>
+<section id="resolve-what-blocks-accept">
+<h3>Resolve what blocks accept<a class="headerlink" href="#resolve-what-blocks-accept" title="Link to this heading"></a></h3>
+<ol class="arabic simple">
+<li><p>Open each section marked as blocking and answer every item (keep gold’s value or use the file’s).</p></li>
+<li><p>Use <strong>Leave out selected</strong> or <strong>Return selected to submitter…</strong> for rows that should not go in.</p></li>
+<li><p>Wait for <strong>Ready to accept.</strong> at the top.</p></li>
+</ol>
+</section>
+<section id="accept-a-submission">
+<h3>Accept a submission<a class="headerlink" href="#accept-a-submission" title="Link to this heading"></a></h3>
+<ol class="arabic simple">
+<li><p>Click <strong>Accept…</strong>. The dialog shows exactly what will be written.</p></li>
+<li><p>Add <strong>Notes for the submitter (optional)</strong>, then <strong>Accept and write to gold</strong>.</p></li>
+<li><p>New rows get their identifiers now; before accept they are only previews.</p></li>
+<li><p>On datasets without identity levels the button is <strong>Accept</strong>: pick the <strong>Match column</strong>, then <strong>Confirm &amp; publish</strong>.</p></li>
+</ol>
+</section>
+<section id="reject-or-send-back">
+<h3>Reject or send back<a class="headerlink" href="#reject-or-send-back" title="Link to this heading"></a></h3>
+<ul class="simple">
+<li><p><strong>Reject…</strong> needs a reason. Nothing is written to gold and the submission is closed.</p></li>
+<li><p><strong>Send back…</strong> needs a comment. The submitter fixes the file and sends it again.</p></li>
+</ul>
+</section>
+</section>
+<section id="who-can-do-what">
+<h2>Who can do what<a class="headerlink" href="#who-can-do-what" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p><strong>Org/Admin</strong>: review every submission and take over another reviewer’s claim.</p></li>
+<li><p><strong>Admins of a gold dataset</strong> (listed on the dataset): review its submissions, including <strong>User</strong> accounts.</p></li>
+<li><p>Everyone else, and viewers even if listed, cannot review.</p></li>
+</ul>
+</section>
+<section id="gotchas">
+<h2>Gotchas<a class="headerlink" href="#gotchas" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p>Accept and reject are final. To change accepted rows, a dataset admin edits them in <strong>Edit Gold</strong>, or the submitter uploads a corrected file and sends it for review.</p></li>
+<li><p>Only the reviewer holding the claim can decide. A claim expires after an hour by default.</p></li>
+<li><p><strong>Send back…</strong> appears only on datasets with identity levels. On other datasets, use <strong>Reject</strong> with a reason; the submitter then uploads a fixed file.</p></li>
+<li><p>Once accept has started, the submission can’t be sent back.</p></li>
+<li><p>You may review your own submission, but you get no “pending review” email for it.</p></li>
+<li><p>The submitter is emailed when you accept, reject or send back, with your note.</p></li>
+</ul>
+<p>See also <a class="reference internal" href="upload-and-send-for-review.html"><span class="std std-doc">Upload data and send it for review</span></a> and <a class="reference internal" href="manage-gold-datasets.html"><span class="std std-doc">Manage gold datasets</span></a>.</p>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="reference-tables.html" class="btn btn-neutral float-left" title="Use reference tables" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="upload-and-send-for-review.html" class="btn btn-neutral float-right" title="Upload data and send it for review" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, DataTecnica, LLC.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

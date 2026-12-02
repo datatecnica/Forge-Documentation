@@ -1,0 +1,232 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manage gold datasets &mdash; Forge  documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=1e2d013c" />
+
+  
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=5929fcd5"></script>
+      <script src="../_static/doctools.js?v=9a2dae69"></script>
+      <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Manage users and roles" href="manage-users-and-roles.html" />
+    <link rel="prev" title="Harmonize data to a schema" href="harmonize-data-to-a-schema.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search"  style="background: #2980B9" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            Forge
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Overview</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../platform/forge-executive-summary.html">Forge</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">User guides</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="define-a-schema.html">Define a schema</a></li>
+<li class="toctree-l1"><a class="reference internal" href="getting-started.html">Getting started</a></li>
+<li class="toctree-l1"><a class="reference internal" href="harmonize-data-to-a-schema.html">Harmonize data to a schema</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Manage gold datasets</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#on-this-page">On this page</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#common-tasks">Common tasks</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#create-a-gold-dataset">Create a gold dataset</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#set-the-identifier-scheme">Set the identifier scheme</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#give-someone-access">Give someone access</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#download-data">Download data</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#find-duplicates">Find duplicates</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#edit-rows">Edit rows</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#upgrade-to-a-new-schema-version">Upgrade to a new schema version</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#who-can-do-what">Who can do what</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#gotchas">Gotchas</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="manage-users-and-roles.html">Manage users and roles</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference-tables.html">Use reference tables</a></li>
+<li class="toctree-l1"><a class="reference internal" href="review-submissions.html">Review submissions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="upload-and-send-for-review.html">Upload data and send it for review</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../reference/registry-api.html">Registry Service API</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/dataforge-api.html">DataForge API</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/sdk.html">Python SDK (forge-sdk)</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #2980B9" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">Forge</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Manage gold datasets</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/guides/manage-gold-datasets.md.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="manage-gold-datasets">
+<h1>Manage gold datasets<a class="headerlink" href="#manage-gold-datasets" title="Link to this heading"></a></h1>
+<blockquote>
+<div><p>Status: Draft · verified 2026-11-24 — checked against the code; needs a pass in the running app</p>
+</div></blockquote>
+<p>A <strong>gold</strong> dataset is the shared, reviewed copy of your data. Rows only get in through accepted submissions; this page is where you set it up and look after it.</p>
+<section id="on-this-page">
+<h2>On this page<a class="headerlink" href="#on-this-page" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p><strong>Datasets</strong>: every gold dataset you can see, with schema version, submissions and rows. A yellow version badge such as <code class="docutils literal notranslate"><span class="pre">v4.0.0</span> <span class="pre">→</span> <span class="pre">v4.0.1</span></code> means a newer schema version is published and the dataset can be upgraded (see <a class="reference internal" href="#upgrade-to-a-new-schema-version"><span class="xref myst">Upgrade to a new schema version</span></a>). <strong>Pending Review</strong> sits above it (see <a class="reference internal" href="review-submissions.html"><span class="std std-doc">Review submissions</span></a>).</p></li>
+<li><p><strong>Raw</strong>: the server’s unfiltered data, for finding field names. <strong>Read keys</strong> (Org and Admin): keys that let an outside server download chosen gold datasets.</p></li>
+<li><p><strong>New dataset</strong> / <strong>Concatenate</strong>: create a dataset; combine datasets of the same schema into another one, replacing its rows.</p></li>
+<li><p><strong>Edit Gold</strong> (admins) or <strong>Dataset</strong> (others): the rows. Its menu has <strong>Edit</strong>, <strong>Duplicates</strong>, <strong>Group by</strong>, <strong>Withdraw/Restore Studies</strong>, <strong>Review &amp; commit</strong>, <strong>Change history</strong>. <strong>Explore</strong> charts and groups them.</p></li>
+<li><p><strong>Version History</strong> (admins): one snapshot per change, with <strong>Download</strong> and <strong>Diff vs prev</strong>.</p></li>
+<li><p><strong>Identity levels</strong>: how rows get their identifiers, and the <strong>Values every data project supplies</strong>.</p></li>
+<li><p><strong>Derived columns</strong>, <strong>Metadata</strong>, <strong>Manage Access</strong>: computed columns and rules, key/value notes, the <strong>Admins</strong> list.</p></li>
+</ul>
+</section>
+<section id="common-tasks">
+<h2>Common tasks<a class="headerlink" href="#common-tasks" title="Link to this heading"></a></h2>
+<section id="create-a-gold-dataset">
+<h3>Create a gold dataset<a class="headerlink" href="#create-a-gold-dataset" title="Link to this heading"></a></h3>
+<ol class="arabic simple">
+<li><p>Click <strong>New dataset</strong>. Enter a <strong>Name</strong>, pick a published <strong>Schema</strong>, click <strong>Identity levels →</strong>.</p></li>
+<li><p>Add levels (e.g. participant, sample): <strong>Identified by</strong>, <strong>Identifier template</strong>, <strong>Identifier column</strong>. Add any project values.</p></li>
+<li><p>Click <strong>Review and create</strong>, then <strong>Create dataset</strong>. The dataset opens on <strong>Derived columns</strong> to finish setup.</p></li>
+</ol>
+</section>
+<section id="set-the-identifier-scheme">
+<h3>Set the identifier scheme<a class="headerlink" href="#set-the-identifier-scheme" title="Link to this heading"></a></h3>
+<ol class="arabic simple">
+<li><p>Click <strong>Configure now →</strong> in the yellow banner (the tab reads <strong>Identifier Scheme</strong> until a scheme is saved), then <strong>Save identity levels</strong>. Until then no submission can be accepted.</p></li>
+<li><p><strong>Must agree on every row</strong> (attributes) lists columns that must match across rows of one identifier; it can change at any time.</p></li>
+<li><p><strong>Use the older single/instance identifier scheme</strong> instead gives ID templates, <strong>Metadata template keys</strong> and <strong>Dedup configuration</strong>.</p></li>
+</ol>
+</section>
+<section id="give-someone-access">
+<h3>Give someone access<a class="headerlink" href="#give-someone-access" title="Link to this heading"></a></h3>
+<ol class="arabic simple">
+<li><p><strong>Manage Access</strong> › <strong>Admins</strong> › <strong>Save admins</strong>. Admins review submissions and edit the data.</p></li>
+<li><p>To let someone contribute, add them to one of the dataset’s data projects instead (see <a class="reference internal" href="upload-and-send-for-review.html"><span class="std std-doc">Upload data and send it for review</span></a>).</p></li>
+</ol>
+</section>
+<section id="download-data">
+<h3>Download data<a class="headerlink" href="#download-data" title="Link to this heading"></a></h3>
+<ul class="simple">
+<li><p>Admins: <strong>Download</strong> in the header (pick columns first), or <strong>Export filtered</strong> under <strong>Edit</strong>. Others: <strong>Download my rows</strong>.</p></li>
+</ul>
+</section>
+<section id="find-duplicates">
+<h3>Find duplicates<a class="headerlink" href="#find-duplicates" title="Link to this heading"></a></h3>
+<ol class="arabic simple">
+<li><p><strong>Edit Gold</strong> › <strong>Duplicates</strong>: choose <strong>Match on column(s)</strong>, click <strong>Find duplicates</strong>.</p></li>
+<li><p>Mark rows to delete or fix cells; then <strong>Review &amp; commit</strong> with a reason.</p></li>
+</ol>
+</section>
+<section id="edit-rows">
+<h3>Edit rows<a class="headerlink" href="#edit-rows" title="Link to this heading"></a></h3>
+<ol class="arabic simple">
+<li><p><strong>Edit Gold</strong> › <strong>Edit</strong>: change cells or tick <strong>Delete</strong>. Edits stay pending (<strong>· N pending</strong>) until committed.</p></li>
+<li><p>Click <strong>Review &amp; commit</strong>, enter a <strong>Reason for change</strong>, then <strong>Commit changes</strong>.</p></li>
+<li><p>To take out a whole study, use <strong>Withdraw/Restore Studies</strong>.</p></li>
+</ol>
+</section>
+<section id="upgrade-to-a-new-schema-version">
+<h3>Upgrade to a new schema version<a class="headerlink" href="#upgrade-to-a-new-schema-version" title="Link to this heading"></a></h3>
+<ul class="simple">
+<li><p>A yellow <code class="docutils literal notranslate"><span class="pre">vA</span> <span class="pre">→</span> <span class="pre">vB</span></code> badge in the list means version B of the schema is published. Open the dataset: when <strong>Latest Available</strong> is newer, a dataset admin clicks <strong>Upgrade to vX</strong> (others ask one). Contributing data projects are flagged to upgrade too.</p></li>
+</ul>
+</section>
+</section>
+<section id="who-can-do-what">
+<h2>Who can do what<a class="headerlink" href="#who-can-do-what" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p><strong>Viewer</strong>: no access to Gold.</p></li>
+<li><p><strong>User</strong>: can create a dataset and becomes its admin. Otherwise sees only datasets they administer, belong to a data project of, or sent data to, and only their own rows.</p></li>
+<li><p><strong>Dataset admin</strong>: edit, set identity levels, upgrade, download everything, manage admins.</p></li>
+<li><p><strong>Org/Admin</strong>: everything, plus <strong>Concatenate</strong>, <strong>Delete</strong> and <strong>Read keys</strong>.</p></li>
+</ul>
+</section>
+<section id="gotchas">
+<h2>Gotchas<a class="headerlink" href="#gotchas" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p><strong>Version History</strong> can’t roll back. Download the old version, or fix rows in <strong>Edit Gold</strong>.</p></li>
+<li><p>Levels and templates lock once the first identifiers exist (first accept or an identifier import). Only attributes can change after that.</p></li>
+<li><p>You can’t remove yourself from <strong>Admins</strong>, and a dataset needs at least one admin.</p></li>
+<li><p>Everyone you add to <strong>Admins</strong> needs a Forge account. Invite them first.</p></li>
+<li><p><strong>Download</strong> gives only rows that pass the current schema, without the <code class="docutils literal notranslate"><span class="pre">_</span></code> provenance columns.</p></li>
+<li><p><strong>Delete</strong> needs a reason and the typed name. The dataset moves to <strong>Deleted datasets</strong>, where Org/Admin can recover it.</p></li>
+<li><p><strong>Metadata</strong> is copied to a data project once, when it’s created. Later edits don’t reach existing projects.</p></li>
+</ul>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="harmonize-data-to-a-schema.html" class="btn btn-neutral float-left" title="Harmonize data to a schema" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="manage-users-and-roles.html" class="btn btn-neutral float-right" title="Manage users and roles" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, DataTecnica, LLC.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

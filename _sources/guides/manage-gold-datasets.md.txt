@@ -1,0 +1,58 @@
+# Manage gold datasets
+> Status: Draft · verified 2026-11-24 — checked against the code; needs a pass in the running app
+
+A **gold** dataset is the shared, reviewed copy of your data. Rows only get in through accepted submissions; this page is where you set it up and look after it.
+
+## On this page
+- **Datasets**: every gold dataset you can see, with schema version, submissions and rows. A yellow version badge such as `v4.0.0 → v4.0.1` means a newer schema version is published and the dataset can be upgraded (see [Upgrade to a new schema version](#upgrade-to-a-new-schema-version)). **Pending Review** sits above it (see [Review submissions](review-submissions.md)).
+- **Raw**: the server's unfiltered data, for finding field names. **Read keys** (Org and Admin): keys that let an outside server download chosen gold datasets.
+- **New dataset** / **Concatenate**: create a dataset; combine datasets of the same schema into another one, replacing its rows.
+- **Edit Gold** (admins) or **Dataset** (others): the rows. Its menu has **Edit**, **Duplicates**, **Group by**, **Withdraw/Restore Studies**, **Review & commit**, **Change history**. **Explore** charts and groups them.
+- **Version History** (admins): one snapshot per change, with **Download** and **Diff vs prev**.
+- **Identity levels**: how rows get their identifiers, and the **Values every data project supplies**.
+- **Derived columns**, **Metadata**, **Manage Access**: computed columns and rules, key/value notes, the **Admins** list.
+
+## Common tasks
+### Create a gold dataset
+1. Click **New dataset**. Enter a **Name**, pick a published **Schema**, click **Identity levels →**.
+2. Add levels (e.g. participant, sample): **Identified by**, **Identifier template**, **Identifier column**. Add any project values.
+3. Click **Review and create**, then **Create dataset**. The dataset opens on **Derived columns** to finish setup.
+
+### Set the identifier scheme
+1. Click **Configure now →** in the yellow banner (the tab reads **Identifier Scheme** until a scheme is saved), then **Save identity levels**. Until then no submission can be accepted.
+2. **Must agree on every row** (attributes) lists columns that must match across rows of one identifier; it can change at any time.
+3. **Use the older single/instance identifier scheme** instead gives ID templates, **Metadata template keys** and **Dedup configuration**.
+
+### Give someone access
+1. **Manage Access** › **Admins** › **Save admins**. Admins review submissions and edit the data.
+2. To let someone contribute, add them to one of the dataset's data projects instead (see [Upload data and send it for review](upload-and-send-for-review.md)).
+
+### Download data
+- Admins: **Download** in the header (pick columns first), or **Export filtered** under **Edit**. Others: **Download my rows**.
+
+### Find duplicates
+1. **Edit Gold** › **Duplicates**: choose **Match on column(s)**, click **Find duplicates**.
+2. Mark rows to delete or fix cells; then **Review & commit** with a reason.
+
+### Edit rows
+1. **Edit Gold** › **Edit**: change cells or tick **Delete**. Edits stay pending (**· N pending**) until committed.
+2. Click **Review & commit**, enter a **Reason for change**, then **Commit changes**.
+3. To take out a whole study, use **Withdraw/Restore Studies**.
+
+### Upgrade to a new schema version
+- A yellow `vA → vB` badge in the list means version B of the schema is published. Open the dataset: when **Latest Available** is newer, a dataset admin clicks **Upgrade to vX** (others ask one). Contributing data projects are flagged to upgrade too.
+
+## Who can do what
+- **Viewer**: no access to Gold.
+- **User**: can create a dataset and becomes its admin. Otherwise sees only datasets they administer, belong to a data project of, or sent data to, and only their own rows.
+- **Dataset admin**: edit, set identity levels, upgrade, download everything, manage admins.
+- **Org/Admin**: everything, plus **Concatenate**, **Delete** and **Read keys**.
+
+## Gotchas
+- **Version History** can't roll back. Download the old version, or fix rows in **Edit Gold**.
+- Levels and templates lock once the first identifiers exist (first accept or an identifier import). Only attributes can change after that.
+- You can't remove yourself from **Admins**, and a dataset needs at least one admin.
+- Everyone you add to **Admins** needs a Forge account. Invite them first.
+- **Download** gives only rows that pass the current schema, without the `_` provenance columns.
+- **Delete** needs a reason and the typed name. The dataset moves to **Deleted datasets**, where Org/Admin can recover it.
+- **Metadata** is copied to a data project once, when it's created. Later edits don't reach existing projects.

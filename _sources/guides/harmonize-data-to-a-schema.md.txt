@@ -1,0 +1,55 @@
+# Harmonize data to a schema
+> Status: Draft · verified 2026-11-24 — checked against the code; needs a pass in the running app
+
+Make your file's columns line up with the schema: match each column to a schema column (CDE), then map its values to the allowed ones. Fixing errors and sending for review are in [Upload data and send it for review](upload-and-send-for-review.md).
+
+## On this page
+- **New project**: creates a data project on a gold dataset. The project takes the dataset's schema and version.
+- **Submit data**: uploads a CSV, TSV or Excel file to a project. Excel files with several sheets ask which sheets to include.
+- **Field Mapping — review and confirm before validating**: one row per file column, with **Map to CDE**, **Confidence** and **Tier** (exact, ai, none, manual).
+- **Issues** tab: one card per column with values to fix, each with **Map to**, **AI suggest** and **{ code }**.
+- **Value mappings applied** (Issues tab): the project's mappings this upload used.
+- **Drop columns or rows** (Overview tab): remove what the schema doesn't need. **Undo last change** brings it back.
+- **Edit data** tab: shows your data with the schema's column names. Your edits are recorded as new versions; the uploaded file stays as it was.
+
+## Common tasks
+### Create a data project
+1. On **Data**, click **New project**.
+2. Enter a **Project Name** and pick a **Gold Dataset**. Fill any required fields it adds.
+3. Click **Create project**.
+
+### Match columns to the schema
+1. Open the project and click **Submit data**.
+2. Forge matches column names: exact names and alternate names first, then AI for the rest.
+3. Check **Map to CDE** on each row. Pick another CDE, or **— skip (keep original) —**. The arrow next to the tier shows the AI's reasoning.
+4. Click **Confirm & validate**. **Skip mapping & validate** checks the file under its own column names.
+
+### Map values to allowed values
+1. On the **Issues** tab, each card lists the column's failing values.
+2. In **Map to**, pick an allowed value, **— keep as-is —** or **— set to null —**. **AI suggest** (or **AI suggest all mappings**) fills these in for you to check.
+3. Click **Save & re-validate** (it reads **Save & resubmit** once the file has left harmonizing). Nothing is saved before that.
+
+### Combine or rewrite a column with code
+1. Turn on **{ code }** on the column's card and write a value expression.
+2. Click **Run** to preview the result without saving, then **Save & re-validate**.
+
+### Split a cell that lists several values
+- When a key cell (one that identifies the row) lists several values, click **Split into one row per value**. The other cells are copied to each new row.
+
+### Drop columns you don't need
+- On **Overview**, pick them under **Columns to drop** and click **Drop N columns…**. **Drop this column** on an Issues card selects it on **Overview**; then click **Drop 1 column…**.
+
+## Who can do what
+- **Viewer**: Data is hidden.
+- **Create a project**: Org, Admin, and admins of the gold dataset.
+- **Upload**: the project's members, plus Org, Admin and gold dataset admins.
+- **Confirm the match, map values, drop or split**: the file's submitter (while still on the project), Org, Admin and gold dataset admins.
+
+## Gotchas
+- A confirmed column match is final. To change it, withdraw the submission and upload again.
+- Several columns matched to one CDE are not merged. They show as an **Unresolved Mapping** error until a value expression combines them.
+- Value mappings and expressions are saved to the project, so every later upload reuses them.
+- Value expressions can be saved only while the upload is being harmonized.
+- Columns Forge fills itself (derived columns, rule columns, assigned IDs) are never offered as a match; your file's copies are left out with a warning.
+- A project needing a schema upgrade takes no uploads until someone clicks **Upgrade** on the project list.
+- "AI matching failed" is an error, not "no matches". Click **Retry**.
