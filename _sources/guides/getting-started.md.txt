@@ -1,0 +1,32 @@
+# Getting started
+> Status: Draft · verified 2026-11-24 — checked against the code; needs a pass in the running app
+
+Forge keeps one agreed definition of your data (a **schema**) and checks every dataset against it before it joins the shared **gold** dataset.
+
+## Pages
+- **Dashboard**: shortcuts and your recent projects.
+- **Schemas**: define, publish and version schemas.
+- **Data**: upload a dataset, match its columns to a schema, fix errors, send it for review.
+- **Gold**: the accepted data, and the queue of submissions waiting for review.
+- **Ref Tables**: controlled vocabularies that schemas use for allowed values.
+- **Users**: invite people (Org and Admin) and assign roles (Org only).
+
+## The Dashboard
+- **Quick Actions**: shortcuts to create a schema or a data project.
+- **Recent projects**: your latest schema and data projects; **Open** goes to one.
+- **Platform Overview** (Org and Admin): totals for the platform.
+
+## Common tasks
+1. **Define a schema** on **Schemas**: upload your variable list, review the AI suggestions, publish.
+2. **Create a gold dataset** on **Gold** and bind it to the published schema.
+3. **Send data for review** on **Data**: open your project (a gold dataset admin creates it and adds you as a member), upload your file with **Submit data**, match columns, fix errors, then click **Submit for review**.
+4. **Review**: the gold dataset's admins accept or reject the submission. Accepted rows land in gold.
+
+## Who can do what
+- **Viewer**: browse schemas and Ref Tables. Data and Gold are hidden.
+- **User**: everything a viewer can, plus create schemas and gold datasets. On gold datasets that list you as an admin you can also open data projects and review. On projects that list you as a member you can upload files and send them for review.
+- **Admin / Org**: see and review everything. Admin can invite people as User or Viewer; only Org assigns roles.
+
+## Gotchas
+- If nobody invited you, after your first login you wait for an Org user to assign your role. Until then you only see "Awaiting approval". Once your role is assigned, log out and sign in again.
+- A published schema version never changes. Editing it creates a new version.
