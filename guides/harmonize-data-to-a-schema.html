@@ -1,0 +1,226 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harmonize data to a schema &mdash; Forge  documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=1e2d013c" />
+
+  
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=5929fcd5"></script>
+      <script src="../_static/doctools.js?v=9a2dae69"></script>
+      <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Manage gold datasets" href="manage-gold-datasets.html" />
+    <link rel="prev" title="Getting started" href="getting-started.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search"  style="background: #2980B9" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            Forge
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Overview</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../platform/forge-executive-summary.html">Forge</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">User guides</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="define-a-schema.html">Define a schema</a></li>
+<li class="toctree-l1"><a class="reference internal" href="getting-started.html">Getting started</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Harmonize data to a schema</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#on-this-page">On this page</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#common-tasks">Common tasks</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#create-a-data-project">Create a data project</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#match-columns-to-the-schema">Match columns to the schema</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#map-values-to-allowed-values">Map values to allowed values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#combine-or-rewrite-a-column-with-code">Combine or rewrite a column with code</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#split-a-cell-that-lists-several-values">Split a cell that lists several values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#drop-columns-you-don-t-need">Drop columns you don’t need</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#who-can-do-what">Who can do what</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#gotchas">Gotchas</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="manage-gold-datasets.html">Manage gold datasets</a></li>
+<li class="toctree-l1"><a class="reference internal" href="manage-users-and-roles.html">Manage users and roles</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference-tables.html">Use reference tables</a></li>
+<li class="toctree-l1"><a class="reference internal" href="review-submissions.html">Review submissions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="upload-and-send-for-review.html">Upload data and send it for review</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../reference/registry-api.html">Registry Service API</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/dataforge-api.html">DataForge API</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/sdk.html">Python SDK (forge-sdk)</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #2980B9" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">Forge</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Harmonize data to a schema</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/guides/harmonize-data-to-a-schema.md.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="harmonize-data-to-a-schema">
+<h1>Harmonize data to a schema<a class="headerlink" href="#harmonize-data-to-a-schema" title="Link to this heading"></a></h1>
+<blockquote>
+<div><p>Status: Draft · verified 2026-11-24 — checked against the code; needs a pass in the running app</p>
+</div></blockquote>
+<p>Make your file’s columns line up with the schema: match each column to a schema column (CDE), then map its values to the allowed ones. Fixing errors and sending for review are in <a class="reference internal" href="upload-and-send-for-review.html"><span class="std std-doc">Upload data and send it for review</span></a>.</p>
+<section id="on-this-page">
+<h2>On this page<a class="headerlink" href="#on-this-page" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p><strong>New project</strong>: creates a data project on a gold dataset. The project takes the dataset’s schema and version.</p></li>
+<li><p><strong>Submit data</strong>: uploads a CSV, TSV or Excel file to a project. Excel files with several sheets ask which sheets to include.</p></li>
+<li><p><strong>Field Mapping — review and confirm before validating</strong>: one row per file column, with <strong>Map to CDE</strong>, <strong>Confidence</strong> and <strong>Tier</strong> (exact, ai, none, manual).</p></li>
+<li><p><strong>Errors|Warnings</strong> tab: one card per column with values to fix, each with <strong>Map to</strong>, <strong>AI suggest</strong> and <strong>{ code }</strong>.</p></li>
+<li><p><strong>Value mappings applied</strong> (<strong>Errors|Warnings</strong> tab): the project’s mappings this upload used.</p></li>
+<li><p><strong>Drop columns or rows</strong> (Overview tab): remove what the schema doesn’t need. <strong>Undo last change</strong> brings it back.</p></li>
+<li><p><strong>Edit data</strong> tab: shows your data with the schema’s column names. Your edits are recorded as new versions; the uploaded file stays as it was.</p></li>
+</ul>
+</section>
+<section id="common-tasks">
+<h2>Common tasks<a class="headerlink" href="#common-tasks" title="Link to this heading"></a></h2>
+<section id="create-a-data-project">
+<h3>Create a data project<a class="headerlink" href="#create-a-data-project" title="Link to this heading"></a></h3>
+<ol class="arabic simple">
+<li><p>On <strong>Data</strong>, click <strong>New project</strong>.</p></li>
+<li><p>Enter a <strong>Project Name</strong> and pick a <strong>Gold Dataset</strong>. Fill any required fields it adds.</p></li>
+<li><p>Click <strong>Create project</strong>.</p></li>
+</ol>
+</section>
+<section id="match-columns-to-the-schema">
+<h3>Match columns to the schema<a class="headerlink" href="#match-columns-to-the-schema" title="Link to this heading"></a></h3>
+<ol class="arabic simple">
+<li><p>Open the project and click <strong>Submit data</strong>.</p></li>
+<li><p>Forge matches column names: exact names and alternate names first, then AI for the rest.</p></li>
+<li><p>Check <strong>Map to CDE</strong> on each row. Pick another CDE, or <strong>— skip (keep original) —</strong> (the column won’t be reviewed or added to gold; your original file keeps it). The arrow next to the tier shows the AI’s reasoning.</p></li>
+<li><p>Click <strong>Confirm &amp; validate</strong>. If some columns aren’t matched, a popup lists them: <strong>Go back</strong> or <strong>Confirm anyway</strong>. <strong>Skip mapping &amp; validate</strong> checks the file under its own column names.</p></li>
+</ol>
+</section>
+<section id="map-values-to-allowed-values">
+<h3>Map values to allowed values<a class="headerlink" href="#map-values-to-allowed-values" title="Link to this heading"></a></h3>
+<ol class="arabic simple">
+<li><p>On the <strong>Errors|Warnings</strong> tab, each card lists the column’s failing values.</p></li>
+<li><p>In <strong>Map to</strong>, pick an allowed value, <strong>— keep as-is —</strong> or <strong>— set to null —</strong>. <strong>AI suggest</strong> (or <strong>AI suggest all mappings</strong>) fills these in for you to check.</p></li>
+<li><p>Click <strong>Save &amp; re-validate</strong> (it reads <strong>Save &amp; resubmit</strong> once the file has left harmonizing). Nothing is saved before that.</p></li>
+</ol>
+</section>
+<section id="combine-or-rewrite-a-column-with-code">
+<h3>Combine or rewrite a column with code<a class="headerlink" href="#combine-or-rewrite-a-column-with-code" title="Link to this heading"></a></h3>
+<ol class="arabic simple">
+<li><p>Turn on <strong>{ code }</strong> on the column’s card and write a value expression.</p></li>
+<li><p>Click <strong>Run</strong> to preview the result without saving, then <strong>Save &amp; re-validate</strong>.</p></li>
+</ol>
+</section>
+<section id="split-a-cell-that-lists-several-values">
+<h3>Split a cell that lists several values<a class="headerlink" href="#split-a-cell-that-lists-several-values" title="Link to this heading"></a></h3>
+<ul class="simple">
+<li><p>When a key cell (one that identifies the row) lists several values, click <strong>Split into one row per value</strong>. The other cells are copied to each new row.</p></li>
+</ul>
+</section>
+<section id="drop-columns-you-don-t-need">
+<h3>Drop columns you don’t need<a class="headerlink" href="#drop-columns-you-don-t-need" title="Link to this heading"></a></h3>
+<ul class="simple">
+<li><p>On <strong>Overview</strong>, pick them under <strong>Columns to drop</strong> and click <strong>Drop N columns…</strong>. <strong>Drop this column</strong> on an <strong>Errors|Warnings</strong> card selects it on <strong>Overview</strong>; then click <strong>Drop 1 column…</strong>.</p></li>
+</ul>
+</section>
+</section>
+<section id="who-can-do-what">
+<h2>Who can do what<a class="headerlink" href="#who-can-do-what" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p><strong>Viewer</strong>: Data is hidden.</p></li>
+<li><p><strong>Create a project</strong>: Org, Admin, and admins of the gold dataset.</p></li>
+<li><p><strong>Upload</strong>: the project’s members, plus Org, Admin and gold dataset admins.</p></li>
+<li><p><strong>Confirm the match, map values, drop or split</strong>: the file’s submitter (while still on the project), Org, Admin and gold dataset admins.</p></li>
+</ul>
+</section>
+<section id="gotchas">
+<h2>Gotchas<a class="headerlink" href="#gotchas" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p>To change a confirmed column match, click <strong>Submitted</strong> on the steps or <strong>Back To Schema Matching</strong> at the bottom of the page (managers, before the submission is sent for review). Fix the matches and press <strong>Confirm &amp; validate</strong>: your value fixes and edits are applied again on the new match; any that no longer fit show on the <strong>Errors|Warnings</strong> tab. <strong>Cancel</strong> leaves the match as it was.</p></li>
+<li><p>Several columns matched to one CDE are not merged. They show as an <strong>Unresolved Mapping</strong> error until a value expression combines them.</p></li>
+<li><p>A column matched to one CDE always takes the CDE’s name on the checks, even when its value expression fails: the values stay as uploaded and the failure shows as an <strong>Unresolved Mapping</strong> error until the code is fixed or cleared.</p></li>
+<li><p>Value mappings and expressions are saved to the project. A later upload isn’t changed by them on its own: its cards start with them, and they apply when you press <strong>Save &amp; re-validate</strong>.</p></li>
+<li><p>Once harmonized, code saved with <strong>Save &amp; resubmit</strong> changes that file only; it isn’t saved to the project.</p></li>
+<li><p>Columns Forge fills itself (derived columns, rule columns, minted IDs) are never offered as a match; your file’s copies are left out with a warning. Your file’s minted IDs are disregarded on rows that have their source keys (Forge mints them); a row with only an ID refers to a row already in gold.</p></li>
+<li><p>A project needing a schema upgrade takes no uploads until someone clicks <strong>Upgrade</strong> on the project list.</p></li>
+<li><p>“AI matching failed” is an error, not “no matches”. Click <strong>Retry</strong>.</p></li>
+</ul>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="getting-started.html" class="btn btn-neutral float-left" title="Getting started" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="manage-gold-datasets.html" class="btn btn-neutral float-right" title="Manage gold datasets" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, DataTecnica, LLC.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

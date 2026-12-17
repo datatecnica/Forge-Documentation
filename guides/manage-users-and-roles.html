@@ -1,0 +1,204 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manage users and roles &mdash; Forge  documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=1e2d013c" />
+
+  
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=5929fcd5"></script>
+      <script src="../_static/doctools.js?v=9a2dae69"></script>
+      <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Use reference tables" href="reference-tables.html" />
+    <link rel="prev" title="Manage gold datasets" href="manage-gold-datasets.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search"  style="background: #2980B9" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            Forge
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Overview</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../platform/forge-executive-summary.html">Forge</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">User guides</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="define-a-schema.html">Define a schema</a></li>
+<li class="toctree-l1"><a class="reference internal" href="getting-started.html">Getting started</a></li>
+<li class="toctree-l1"><a class="reference internal" href="harmonize-data-to-a-schema.html">Harmonize data to a schema</a></li>
+<li class="toctree-l1"><a class="reference internal" href="manage-gold-datasets.html">Manage gold datasets</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Manage users and roles</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#on-this-page">On this page</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#common-tasks">Common tasks</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#invite-someone">Invite someone</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#approve-someone-waiting-for-a-role">Approve someone waiting for a role</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#change-someone-s-role">Change someone’s role</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#deactivate-or-reactivate-an-account">Deactivate or reactivate an account</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#who-can-do-what">Who can do what</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#gotchas">Gotchas</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="reference-tables.html">Use reference tables</a></li>
+<li class="toctree-l1"><a class="reference internal" href="review-submissions.html">Review submissions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="upload-and-send-for-review.html">Upload data and send it for review</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../reference/registry-api.html">Registry Service API</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/dataforge-api.html">DataForge API</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/sdk.html">Python SDK (forge-sdk)</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #2980B9" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">Forge</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Manage users and roles</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/guides/manage-users-and-roles.md.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="manage-users-and-roles">
+<h1>Manage users and roles<a class="headerlink" href="#manage-users-and-roles" title="Link to this heading"></a></h1>
+<blockquote>
+<div><p>Status: Draft · verified 2026-11-24 — checked against the code; needs a pass in the running app</p>
+</div></blockquote>
+<p><strong>Users</strong> is where Org and Admin let people into Forge and decide what each person can do.</p>
+<section id="on-this-page">
+<h2>On this page<a class="headerlink" href="#on-this-page" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p><strong>Invite user</strong>: add someone by email and pick their role.</p></li>
+<li><p><strong>Users</strong> tab (Org): <strong>Pending Approval</strong>, <strong>Invited</strong>, <strong>Active Users</strong> (filter by role), <strong>Revoked invitations</strong>, <strong>Inactive</strong>.</p></li>
+<li><p><strong>Invites</strong> tab (Admin): the invites still waiting for a first sign-in.</p></li>
+<li><p><strong>Notify</strong> tab (Org): email all active users, or everyone with one role.</p></li>
+<li><p><strong>My Profile</strong>: your name and organisation; email and role are read-only.</p></li>
+<li><p><strong>History</strong>: everything that has happened to an account, oldest first.</p></li>
+</ul>
+</section>
+<section id="common-tasks">
+<h2>Common tasks<a class="headerlink" href="#common-tasks" title="Link to this heading"></a></h2>
+<section id="invite-someone">
+<h3>Invite someone<a class="headerlink" href="#invite-someone" title="Link to this heading"></a></h3>
+<ol class="arabic simple">
+<li><p>Click <strong>Invite user</strong>, enter their email, pick a <strong>Role</strong>, click <strong>Send invite</strong>.</p></li>
+<li><p>They get that role when they first sign in with Google, with no approval step. If you see “No email was sent”, use <strong>Copy link</strong> and send it yourself.</p></li>
+<li><p>To withdraw an invite before they sign in, click <strong>Revoke</strong>.</p></li>
+</ol>
+</section>
+<section id="approve-someone-waiting-for-a-role">
+<h3>Approve someone waiting for a role<a class="headerlink" href="#approve-someone-waiting-for-a-role" title="Link to this heading"></a></h3>
+<ol class="arabic simple">
+<li><p>Click the <strong>Users</strong> tab (the page opens on <strong>My Profile</strong>) and find them under <strong>Pending Approval</strong>.</p></li>
+<li><p>Choose a role in <strong>Select role…</strong> and click <strong>Approve</strong>.</p></li>
+</ol>
+</section>
+<section id="change-someone-s-role">
+<h3>Change someone’s role<a class="headerlink" href="#change-someone-s-role" title="Link to this heading"></a></h3>
+<ul class="simple">
+<li><p>On the <strong>Users</strong> tab, under <strong>Active Users</strong>, pick a new role in the dropdown on their row. It saves straight away.</p></li>
+</ul>
+</section>
+<section id="deactivate-or-reactivate-an-account">
+<h3>Deactivate or reactivate an account<a class="headerlink" href="#deactivate-or-reactivate-an-account" title="Link to this heading"></a></h3>
+<ol class="arabic simple">
+<li><p>Click <strong>Deactivate</strong> on their row. They move to <strong>Inactive</strong>; next time they open Forge they see “Account deactivated”, with a <strong>Request Reactivation</strong> button.</p></li>
+<li><p>To restore access, click <strong>Reactivate</strong> under <strong>Inactive</strong>.</p></li>
+</ol>
+</section>
+</section>
+<section id="who-can-do-what">
+<h2>Who can do what<a class="headerlink" href="#who-can-do-what" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p><strong>Org</strong>: everything on this page: invite with any role, approve, change roles, deactivate, reactivate.</p></li>
+<li><p><strong>Admin</strong>: invite as <strong>user</strong> or <strong>viewer</strong> only, and only people who haven’t signed up yet. Can revoke only invites they sent.</p></li>
+<li><p><strong>User / Viewer</strong>: only <strong>My Profile</strong>. For what each role can do elsewhere, see <a class="reference internal" href="getting-started.html"><span class="std std-doc">Getting started</span></a>.</p></li>
+</ul>
+</section>
+<section id="gotchas">
+<h2>Gotchas<a class="headerlink" href="#gotchas" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p>An invite works only for the exact Google address invited. If they sign in with another address, they wait under <strong>Pending Approval</strong>.</p></li>
+<li><p>People who sign up without an invite see “Awaiting approval” until an Org user approves them. An Admin can’t approve them, even by inviting them.</p></li>
+<li><p>You can’t change your own role or deactivate yourself.</p></li>
+<li><p>The <strong>founder</strong> (the first Org account) must stay Org, and no other Org user can change or deactivate it. The founder can pass that status to another Org user with <strong>Make founder</strong>.</p></li>
+<li><p>After a role change, ask the person to sign out and back in. Until then some pages may still act on their old role.</p></li>
+<li><p>A deactivated account can’t be re-invited; reactivate it instead.</p></li>
+</ul>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="manage-gold-datasets.html" class="btn btn-neutral float-left" title="Manage gold datasets" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="reference-tables.html" class="btn btn-neutral float-right" title="Use reference tables" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, DataTecnica, LLC.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

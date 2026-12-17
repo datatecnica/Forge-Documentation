@@ -1,0 +1,49 @@
+# Upload data and send it for review
+> Status: Draft · verified 2026-11-24 — checked against the code; needs a pass in the running app
+
+Upload a file to a data project, fix what Forge's checks find, and send it to review for the gold dataset.
+
+## On this page
+- **Submit data** (on a project): upload a CSV, TSV or Excel file. It becomes a new submission.
+- **Overview**: summary, **Drop columns or rows**, **Data preview**, **Download current file**, and the review outcome.
+- **Errors|Warnings**: **Schema compliance** fix cards per column, **Row checks**, **Table checks**, and what **Differs from gold**. **Download JSON** / **Download CSV** save the report.
+- **Edit data**: change cells or **Add row**, then **Save & Validate**.
+- **Contributed to gold**: your rows that are now in gold.
+- **Transformation logs** / **Raw**: who changed the submission and how, and the raw report.
+
+## Common tasks
+### Upload and validate a file
+1. Open your project on **Data** and click **Submit data**.
+2. Confirm the column matches (see [Harmonize data to a schema](harmonize-data-to-a-schema.md)). Validation then runs on its own.
+
+### Fix validation errors
+1. On **Errors|Warnings**, work through each column's card. Map a bad value in **Map to** (see [Harmonize data to a schema](harmonize-data-to-a-schema.md)), then **Save & re-validate** to check again (it reads **Save & resubmit** after a send-back or once the file is ready).
+2. **Fix in the file** opens **Edit data** on just those rows. Fix them and **Save & Validate**.
+3. Other fixes on a card:
+   - **Drop this column** (a column Forge fills itself or only admins supply) selects it on **Overview**; then click **Drop 1 column…**.
+   - **Leave out N rows** (blank required cells) and **Split into one row per value** (a key cell listing several values) ask you to confirm first.
+4. Or fix the file yourself and click **Upload corrections**. Drops and splits can be reverted with **Undo last change** on **Overview**.
+
+### Add new rows or change existing ones
+1. Upload one file with both. Forge compares it with gold, and rows new to gold are added on accept.
+2. A value that differs from gold shows under **Differs from gold**. Gold keeps its value unless you ask and the reviewer approves: pick **Correction: it was wrong** or **Update: it changed** in the row's **Why** list, give a reason, and **Save requests**. To keep gold's value instead, leave the row on **No request (keep gold's value)** (the default) and **Save requests**. Each row under **Differs from gold** is an **Error** until its answer is saved. Only the person who uploaded the file can answer.
+
+### Send it for review
+1. When the checks pass, the banner reads **Ready to submit.** Click **Submit for review**. Reviewers are only told when you do. While errors remain under **Differs from gold** or **Fix your file**, the banner reads **Not ready to submit.** and **Submit for review** is greyed out: correct the file, or answer each **Differs from gold** row and **Save requests**.
+2. While under review the file is read only. To change it, ask the reviewer to send it back, or **Withdraw** it. Afterwards, **Overview** shows the **Review report**: what was added or changed, or the **Rejection reason**.
+3. If the reviewer sends it back, fix it and click **Submit for review** in the **Sent back by the reviewer** box.
+
+### Withdraw a submission
+Click **Withdraw**. You can't withdraw once it has been accepted or rejected.
+
+## Who can do what
+- **Viewer**: no access to Data.
+- **Project member**: can read the project's submissions, but uploads, fixes, sends for review and withdraws only their own.
+- **Org, Admin, or an admin of the gold dataset**: can do all of this on any submission in the project.
+
+## Gotchas
+- A rejected submission is closed: you can't fix or withdraw it. Upload the corrected file as a new submission with **Submit data**.
+- Only errors block **Submit for review**. Differences from gold never do, but if you haven't requested some, a popup asks first: **Go back** to request them, or **Submit anyway** and gold keeps its value.
+- If every row already matches gold, there is nothing to send for review. Withdraw it instead.
+- If the file changed after the last check, click **Check the current file** before sending it for review.
+- An accepted submission can't be changed. Send further changes as a new submission.
