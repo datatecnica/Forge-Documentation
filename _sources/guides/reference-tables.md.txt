@@ -1,0 +1,41 @@
+# Use reference tables
+> Status: Draft · verified 2026-11-24 — checked against the code; needs a pass in the running app
+
+A **reference table** is a shared list of allowed codes (for example a diagnosis list) that schema fields can point to instead of typing their values in.
+
+## On this page
+- **New table**: upload a CSV or TSV to create a table.
+- **Tables**: every table with its **Type**, **Version**, **Entries** and **Status**. Click a row to open it.
+- **Entries**: the table's rows, with search and **↓ Download CSV**. **Hierarchical** tables show as a tree.
+- **Versions**: every saved version, with **Restore**.
+- **Edit**, **Edit Entries**, **Publish**, **Delete**: change the open table.
+
+## Common tasks
+### Upload a reference table
+1. Click **New table**, enter a **Display name** and pick **Flat** or **Hierarchical**.
+2. **Choose CSV…**, then check the **Column designators**: **Code / ID column** and **Display column** (plus **Parent code column** for a tree).
+3. Click **Create table**.
+
+### Edit entries
+1. Open the table and click **Edit Entries**.
+2. Edit cells, use **+ Add row** or ×, or load a whole new file with **↑ Replace via CSV**.
+3. Click **Save changes**.
+
+### Restore an earlier version
+On **Versions**, click **Restore** next to the version you want.
+
+### Use a reference table in a schema
+For an enum field, under **Allowed Values** choose **Reference table** instead of **Inline**, then pick the table. See [Define a schema](define-a-schema.md).
+
+## Who can do what
+- **Viewer** and **User**: browse and download only.
+- **Org** and **Admin**: create, edit, publish, restore and delete.
+
+## Gotchas
+- **Publish** only marks a table as final (**○ draft** → **● published**) and can't be undone. Draft tables can already be used in schemas.
+- **Delete** doesn't check which schemas use the table, and there's no undo on this page.
+- Every save, including a restore, creates a new version. Restore does not rewind; it copies the old version forward.
+- Published schemas that use the table move to the new version and get a new schema version themselves (major if the codes change). Forge lists them and asks before saving.
+- Data is checked against the **Code / ID column** only, not the display labels. See [Upload data and send it for review](upload-and-send-for-review.md).
+- Table names must be unique. Display names that differ only in case, spaces or symbols can clash.
+- **↑ Replace via CSV** replaces every row in the editor. Nothing is saved until **Save changes**.

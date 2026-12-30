@@ -1,0 +1,181 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Getting started &mdash; Forge  documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=1e2d013c" />
+
+  
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=5929fcd5"></script>
+      <script src="../_static/doctools.js?v=9a2dae69"></script>
+      <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Harmonize data to a schema" href="harmonize-data-to-a-schema.html" />
+    <link rel="prev" title="Define a schema" href="define-a-schema.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search"  style="background: #2980B9" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            Forge
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Overview</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../platform/forge-executive-summary.html">Forge</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">User guides</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="define-a-schema.html">Define a schema</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Getting started</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#pages">Pages</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#the-dashboard">The Dashboard</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#common-tasks">Common tasks</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#who-can-do-what">Who can do what</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#gotchas">Gotchas</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="harmonize-data-to-a-schema.html">Harmonize data to a schema</a></li>
+<li class="toctree-l1"><a class="reference internal" href="manage-gold-datasets.html">Manage gold datasets</a></li>
+<li class="toctree-l1"><a class="reference internal" href="manage-users-and-roles.html">Manage users and roles</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference-tables.html">Use reference tables</a></li>
+<li class="toctree-l1"><a class="reference internal" href="review-submissions.html">Review submissions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="upload-and-send-for-review.html">Upload data and send it for review</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../reference/registry-api.html">Registry Service API</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/dataforge-api.html">DataForge API</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/sdk.html">Python SDK (forge-sdk)</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #2980B9" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">Forge</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Getting started</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/guides/getting-started.md.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="getting-started">
+<h1>Getting started<a class="headerlink" href="#getting-started" title="Link to this heading"></a></h1>
+<blockquote>
+<div><p>Status: Draft · verified 2026-11-24 — checked against the code; needs a pass in the running app</p>
+</div></blockquote>
+<p>Forge keeps one agreed definition of your data (a <strong>schema</strong>) and checks every dataset against it before it joins the shared <strong>gold</strong> dataset.</p>
+<section id="pages">
+<h2>Pages<a class="headerlink" href="#pages" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p><strong>Dashboard</strong>: shortcuts and your recent projects.</p></li>
+<li><p><strong>Schemas</strong>: define, publish and version schemas.</p></li>
+<li><p><strong>Data</strong>: upload a dataset, match its columns to a schema, fix errors, send it for review.</p></li>
+<li><p><strong>Gold</strong>: the accepted data, and the queue of submissions waiting for review.</p></li>
+<li><p><strong>Ref Tables</strong>: controlled vocabularies that schemas use for allowed values.</p></li>
+<li><p><strong>Users</strong>: invite people (Org and Admin) and assign roles (Org only).</p></li>
+</ul>
+</section>
+<section id="the-dashboard">
+<h2>The Dashboard<a class="headerlink" href="#the-dashboard" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p><strong>Quick Actions</strong>: shortcuts to create a schema or a data project.</p></li>
+<li><p><strong>Recent projects</strong>: your latest schema and data projects; <strong>Open</strong> goes to one.</p></li>
+<li><p><strong>Platform Overview</strong> (Org and Admin): totals for the platform.</p></li>
+</ul>
+</section>
+<section id="common-tasks">
+<h2>Common tasks<a class="headerlink" href="#common-tasks" title="Link to this heading"></a></h2>
+<ol class="arabic simple">
+<li><p><strong>Define a schema</strong> on <strong>Schemas</strong>: upload your variable list, review the AI suggestions, publish.</p></li>
+<li><p><strong>Create a gold dataset</strong> on <strong>Gold</strong> and bind it to the published schema.</p></li>
+<li><p><strong>Send data for review</strong> on <strong>Data</strong>: open your project (a gold dataset admin creates it and adds you as a member), upload your file with <strong>Submit data</strong>, match columns, fix errors, then click <strong>Submit for review</strong>.</p></li>
+<li><p><strong>Review</strong>: the gold dataset’s admins accept or reject the submission. Accepted rows land in gold.</p></li>
+</ol>
+</section>
+<section id="who-can-do-what">
+<h2>Who can do what<a class="headerlink" href="#who-can-do-what" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p><strong>Viewer</strong>: browse schemas and Ref Tables. Data and Gold are hidden.</p></li>
+<li><p><strong>User</strong>: everything a viewer can, plus create schemas and gold datasets. On gold datasets that list you as an admin you can also open data projects and review. On projects that list you as a member you can upload files and send them for review.</p></li>
+<li><p><strong>Admin / Org</strong>: see and review everything. Admin can invite people as User or Viewer; only Org assigns roles.</p></li>
+</ul>
+</section>
+<section id="gotchas">
+<h2>Gotchas<a class="headerlink" href="#gotchas" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p>If nobody invited you, after your first login you wait for an Org user to assign your role. Until then you only see “Awaiting approval”. Once your role is assigned, log out and sign in again.</p></li>
+<li><p>A published schema version never changes. Editing it creates a new version.</p></li>
+</ul>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="define-a-schema.html" class="btn btn-neutral float-left" title="Define a schema" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="harmonize-data-to-a-schema.html" class="btn btn-neutral float-right" title="Harmonize data to a schema" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, DataTecnica, LLC.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

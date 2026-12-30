@@ -1,0 +1,42 @@
+# Manage users and roles
+> Status: Draft · verified 2026-11-24 — checked against the code; needs a pass in the running app
+
+**Users** is where Org and Admin let people into Forge and decide what each person can do.
+
+## On this page
+- **Invite user**: add someone by email and pick their role.
+- **Users** tab (Org): **Pending Approval**, **Invited**, **Active Users** (filter by role), **Revoked invitations**, **Inactive**.
+- **Invites** tab (Admin): the invites still waiting for a first sign-in.
+- **Notify** tab (Org): email all active users, or everyone with one role.
+- **My Profile**: your name and organisation; email and role are read-only.
+- **History**: everything that has happened to an account, oldest first.
+
+## Common tasks
+### Invite someone
+1. Click **Invite user**, enter their email, pick a **Role**, click **Send invite**.
+2. They get that role when they first sign in with Google, with no approval step. If you see "No email was sent", use **Copy link** and send it yourself.
+3. To withdraw an invite before they sign in, click **Revoke**.
+
+### Approve someone waiting for a role
+1. Click the **Users** tab (the page opens on **My Profile**) and find them under **Pending Approval**.
+2. Choose a role in **Select role…** and click **Approve**.
+
+### Change someone's role
+- On the **Users** tab, under **Active Users**, pick a new role in the dropdown on their row. It saves straight away.
+
+### Deactivate or reactivate an account
+1. Click **Deactivate** on their row. They move to **Inactive**; next time they open Forge they see "Account deactivated", with a **Request Reactivation** button.
+2. To restore access, click **Reactivate** under **Inactive**.
+
+## Who can do what
+- **Org**: everything on this page: invite with any role, approve, change roles, deactivate, reactivate.
+- **Admin**: invite as **user** or **viewer** only, and only people who haven't signed up yet. Can revoke only invites they sent.
+- **User / Viewer**: only **My Profile**. For what each role can do elsewhere, see [Getting started](getting-started.md).
+
+## Gotchas
+- An invite works only for the exact Google address invited. If they sign in with another address, they wait under **Pending Approval**.
+- People who sign up without an invite see "Awaiting approval" until an Org user approves them. An Admin can't approve them, even by inviting them.
+- You can't change your own role or deactivate yourself.
+- The **founder** (the first Org account) must stay Org, and no other Org user can change or deactivate it. The founder can pass that status to another Org user with **Make founder**.
+- After a role change, ask the person to sign out and back in. Until then some pages may still act on their old role.
+- A deactivated account can't be re-invited; reactivate it instead.

@@ -1,0 +1,42 @@
+# Define a schema
+> Status: Draft · verified 2026-11-24 — checked against the code; needs a pass in the running app
+
+The **Schemas** page is where you build a schema from your variable list, publish it, and release new versions of it.
+
+## On this page
+- **New schema** / **Import schema .zip**: start a schema, or resume an exported project.
+- **My Projects**: your work in progress. Each card has **View**, **Edit**, **Export**, **Delete**, **History**.
+- **Published**: every published schema. Click a row to open it.
+- **Explore**: search elements across schemas; download as **CSV** or **Excel**.
+- On an open schema: **Elements**, **Rules**, **History** (versions), **Permissions**, **Suggest CDEs**, **Download**.
+
+## Common tasks
+### Create a schema from a variable list
+1. Click **New schema**. Enter a **Schema identifier** and **Display name**, then **Continue →**.
+2. Pick **Import from CSV** and **Choose file** (CSV, TSV or Excel). Check the column mapping; only **Variable Name** is required. Click **Continue →**. (No file? Pick **Start from scratch**.)
+3. On **Configure**, click **Start Analysis & Continue →** for AI suggestions, or **Skip Analysis — Accept All Raw →**.
+4. On **Elements**, click an element's row to edit it and **Apply** its AI suggestion, or **Accept High-Confidence** / **Accept All**. Use **Add element** for anything missing.
+5. Click **Validation Rules →**. Rules are optional: **+ Add rule** or **Upload JSON**, then **Review & Publish →**.
+6. Click **Publish schema →**.
+
+### Publish a new version
+1. Open the schema from **Published** and click **Fork & edit elements** (or **Fork & upload CSV** to add variables from a file).
+2. Change elements, or rules on the **Validation Rules** step, then click **Review & Publish →**. Add a **Change summary** (required) and click **Publish now →**.
+
+### Suggest CDEs to someone else's schema
+1. Open the schema, go to **Suggest CDEs**, then **Enter CDEs** or **Upload a CDE file**.
+2. Give a **Reason** and click **Submit suggestion**. Track it under **My suggestions**.
+
+## Who can do what
+- **Viewer**: browse and download only.
+- **User**: create schemas, fork any schema, suggest CDEs. Can republish only schemas they created or were granted.
+- **Org / Admin**: edit any schema and project, grant publish access on **Permissions**, and accept or reject suggestions under **Review suggested CDEs**.
+
+## Gotchas
+- A published version never changes. Each publish makes a new version; removing a field or changing its type or allowed values makes a major version.
+- Published display names must be unique.
+- To publish a fork of a schema you weren't given access to, change the **Schema identifier (slug)** and it publishes as a new schema.
+- If someone publishes while you edit, your publish is blocked. **Pull** the new version first; your copy is downloaded before it is replaced.
+- **Fork & upload CSV** adds new variable names and updates existing elements with the file's values (a blank cell keeps the current value). Elements missing from the file are kept. **Review changes** shows every update before you publish.
+- **Hard delete** removes the published schema permanently, not just your project.
+- Next: [create a gold dataset](manage-gold-datasets.md) on it, then [upload data and send it for review](upload-and-send-for-review.md).

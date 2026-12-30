@@ -1,0 +1,216 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Upload data and send it for review &mdash; Forge  documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=1e2d013c" />
+
+  
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=5929fcd5"></script>
+      <script src="../_static/doctools.js?v=9a2dae69"></script>
+      <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Registry Service API" href="../reference/registry-api.html" />
+    <link rel="prev" title="Review submissions" href="review-submissions.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search"  style="background: #2980B9" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            Forge
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Overview</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../platform/forge-executive-summary.html">Forge</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">User guides</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="define-a-schema.html">Define a schema</a></li>
+<li class="toctree-l1"><a class="reference internal" href="getting-started.html">Getting started</a></li>
+<li class="toctree-l1"><a class="reference internal" href="harmonize-data-to-a-schema.html">Harmonize data to a schema</a></li>
+<li class="toctree-l1"><a class="reference internal" href="manage-gold-datasets.html">Manage gold datasets</a></li>
+<li class="toctree-l1"><a class="reference internal" href="manage-users-and-roles.html">Manage users and roles</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference-tables.html">Use reference tables</a></li>
+<li class="toctree-l1"><a class="reference internal" href="review-submissions.html">Review submissions</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Upload data and send it for review</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#on-this-page">On this page</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#common-tasks">Common tasks</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#upload-and-validate-a-file">Upload and validate a file</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#fix-validation-errors">Fix validation errors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#add-new-rows-or-change-existing-ones">Add new rows or change existing ones</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#send-it-for-review">Send it for review</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#withdraw-a-submission">Withdraw a submission</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#who-can-do-what">Who can do what</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#gotchas">Gotchas</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../reference/registry-api.html">Registry Service API</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/dataforge-api.html">DataForge API</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/sdk.html">Python SDK (forge-sdk)</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #2980B9" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">Forge</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Upload data and send it for review</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/guides/upload-and-send-for-review.md.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="upload-data-and-send-it-for-review">
+<h1>Upload data and send it for review<a class="headerlink" href="#upload-data-and-send-it-for-review" title="Link to this heading"></a></h1>
+<blockquote>
+<div><p>Status: Draft · verified 2026-11-24 — checked against the code; needs a pass in the running app</p>
+</div></blockquote>
+<p>Upload a file to a data project, fix what Forge’s checks find, and send it to review for the gold dataset.</p>
+<section id="on-this-page">
+<h2>On this page<a class="headerlink" href="#on-this-page" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p><strong>Submit data</strong> (on a project): upload a CSV, TSV or Excel file. It becomes a new submission.</p></li>
+<li><p><strong>Overview</strong>: summary, <strong>Drop columns or rows</strong>, <strong>Data preview</strong>, <strong>Download current file</strong>, and the review outcome.</p></li>
+<li><p><strong>Errors|Warnings</strong>: <strong>Schema compliance</strong> fix cards per column, <strong>Row checks</strong>, <strong>Table checks</strong>, and what <strong>Differs from gold</strong>. <strong>Download JSON</strong> / <strong>Download CSV</strong> save the report.</p></li>
+<li><p><strong>Edit data</strong>: change cells or <strong>Add row</strong>, then <strong>Save &amp; Validate</strong>.</p></li>
+<li><p><strong>Contributed to gold</strong>: your rows that are now in gold.</p></li>
+<li><p><strong>Transformation logs</strong> / <strong>Raw</strong>: who changed the submission and how, and the raw report.</p></li>
+</ul>
+</section>
+<section id="common-tasks">
+<h2>Common tasks<a class="headerlink" href="#common-tasks" title="Link to this heading"></a></h2>
+<section id="upload-and-validate-a-file">
+<h3>Upload and validate a file<a class="headerlink" href="#upload-and-validate-a-file" title="Link to this heading"></a></h3>
+<ol class="arabic simple">
+<li><p>Open your project on <strong>Data</strong> and click <strong>Submit data</strong>.</p></li>
+<li><p>Confirm the column matches (see <a class="reference internal" href="harmonize-data-to-a-schema.html"><span class="std std-doc">Harmonize data to a schema</span></a>). Validation then runs on its own.</p></li>
+</ol>
+</section>
+<section id="fix-validation-errors">
+<h3>Fix validation errors<a class="headerlink" href="#fix-validation-errors" title="Link to this heading"></a></h3>
+<ol class="arabic simple">
+<li><p>On <strong>Errors|Warnings</strong>, work through each column’s card. Map a bad value in <strong>Map to</strong> (see <a class="reference internal" href="harmonize-data-to-a-schema.html"><span class="std std-doc">Harmonize data to a schema</span></a>), then <strong>Save &amp; re-validate</strong> to check again (it reads <strong>Save &amp; resubmit</strong> after a send-back or once the file is ready).</p></li>
+<li><p><strong>Fix in the file</strong> opens <strong>Edit data</strong> on just those rows. Fix them and <strong>Save &amp; Validate</strong>.</p></li>
+<li><p>Other fixes on a card:</p>
+<ul class="simple">
+<li><p><strong>Drop this column</strong> (a column Forge fills itself or only admins supply) selects it on <strong>Overview</strong>; then click <strong>Drop 1 column…</strong>.</p></li>
+<li><p><strong>Leave out N rows</strong> (blank required cells) and <strong>Split into one row per value</strong> (a key cell listing several values) ask you to confirm first.</p></li>
+</ul>
+</li>
+<li><p>Or fix the file yourself and click <strong>Upload corrections</strong>. Drops and splits can be reverted with <strong>Undo last change</strong> on <strong>Overview</strong>.</p></li>
+</ol>
+</section>
+<section id="add-new-rows-or-change-existing-ones">
+<h3>Add new rows or change existing ones<a class="headerlink" href="#add-new-rows-or-change-existing-ones" title="Link to this heading"></a></h3>
+<ol class="arabic simple">
+<li><p>Upload one file with both. Forge compares it with gold, and rows new to gold are added on accept.</p></li>
+<li><p>A value that differs from gold shows under <strong>Differs from gold</strong>. Gold keeps its value unless you ask and the reviewer approves: pick <strong>Correction: it was wrong</strong> or <strong>Update: it changed</strong> in the row’s <strong>Why</strong> list, give a reason, and <strong>Save requests</strong>. To keep gold’s value instead, leave the row on <strong>No request (keep gold’s value)</strong> (the default) and <strong>Save requests</strong>. Each row under <strong>Differs from gold</strong> is an <strong>Error</strong> until its answer is saved. Only the person who uploaded the file can answer.</p></li>
+</ol>
+</section>
+<section id="send-it-for-review">
+<h3>Send it for review<a class="headerlink" href="#send-it-for-review" title="Link to this heading"></a></h3>
+<ol class="arabic simple">
+<li><p>When the checks pass, the banner reads <strong>Ready to submit.</strong> Click <strong>Submit for review</strong>. Reviewers are only told when you do. While errors remain under <strong>Differs from gold</strong> or <strong>Fix your file</strong>, the banner reads <strong>Not ready to submit.</strong> and <strong>Submit for review</strong> is greyed out: correct the file, or answer each <strong>Differs from gold</strong> row and <strong>Save requests</strong>.</p></li>
+<li><p>While under review the file is read only. To change it, ask the reviewer to send it back, or <strong>Withdraw</strong> it. Afterwards, <strong>Overview</strong> shows the <strong>Review report</strong>: what was added or changed, or the <strong>Rejection reason</strong>.</p></li>
+<li><p>If the reviewer sends it back, fix it and click <strong>Submit for review</strong> in the <strong>Sent back by the reviewer</strong> box.</p></li>
+</ol>
+</section>
+<section id="withdraw-a-submission">
+<h3>Withdraw a submission<a class="headerlink" href="#withdraw-a-submission" title="Link to this heading"></a></h3>
+<p>Click <strong>Withdraw</strong>. You can’t withdraw once it has been accepted or rejected.</p>
+</section>
+</section>
+<section id="who-can-do-what">
+<h2>Who can do what<a class="headerlink" href="#who-can-do-what" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p><strong>Viewer</strong>: no access to Data.</p></li>
+<li><p><strong>Project member</strong>: can read the project’s submissions, but uploads, fixes, sends for review and withdraws only their own.</p></li>
+<li><p><strong>Org, Admin, or an admin of the gold dataset</strong>: can do all of this on any submission in the project.</p></li>
+</ul>
+</section>
+<section id="gotchas">
+<h2>Gotchas<a class="headerlink" href="#gotchas" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p>A rejected submission is closed: you can’t fix or withdraw it. Upload the corrected file as a new submission with <strong>Submit data</strong>.</p></li>
+<li><p>Only errors block <strong>Submit for review</strong>. Differences from gold never do, but if you haven’t requested some, a popup asks first: <strong>Go back</strong> to request them, or <strong>Submit anyway</strong> and gold keeps its value.</p></li>
+<li><p>If every row already matches gold, there is nothing to send for review. Withdraw it instead.</p></li>
+<li><p>If the file changed after the last check, click <strong>Check the current file</strong> before sending it for review.</p></li>
+<li><p>An accepted submission can’t be changed. Send further changes as a new submission.</p></li>
+</ul>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="review-submissions.html" class="btn btn-neutral float-left" title="Review submissions" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="../reference/registry-api.html" class="btn btn-neutral float-right" title="Registry Service API" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, DataTecnica, LLC.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>
